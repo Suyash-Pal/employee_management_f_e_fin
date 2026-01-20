@@ -1,0 +1,131 @@
+/* Shared page container */
+.page-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Page heading */
+.page-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #1f2937;
+}
+
+/* Form layout */
+.form-box {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.form-box input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  min-width: 200px;
+}
+
+.form-box input:focus {
+  outline: none;
+  border-color: #1e3c72;
+}
+
+/* Primary button */
+.form-box button {
+  padding: 12px 22px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #1e3c72, #4facfe);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-box button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+thead {
+  background: #f1f5f9;
+}
+
+th {
+  padding: 14px;
+  font-size: 13px;
+  text-transform: uppercase;
+  color: #6b7280;
+  text-align: left;
+}
+
+td {
+  padding: 14px;
+  font-size: 14px;
+  color: #1f2937;
+}
+
+tr:not(:last-child) {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tr:hover {
+  background: #f9fafb;
+}
+
+/* Delete button */
+.danger-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.danger-btn:hover {
+  background: #dc2626;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #1e3c72;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+.page-container {
+  max-width: 100%;
+  margin: 0;
+}
+.page-container {
+  background: var(--bg-card);
+  color: var(--text-primary);
+}
+
+th {
+  color: var(--text-secondary);
+}
+
+tr:not(:last-child) {
+  border-bottom: 1px solid var(--border-color);
+}

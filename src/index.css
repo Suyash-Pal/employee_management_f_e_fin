@@ -1,0 +1,71 @@
+:root {
+  --primary: #1e3c72;
+  --secondary: #2a5298;
+  --accent: #4facfe;
+  --bg: #f4f6fb;
+  --card-bg: #ffffff;
+  --text-dark: #1f2937;
+  --text-light: #6b7280;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(180deg, #f4f6fb, #eef2f7);
+  color: var(--text-dark);
+}
+.app-layout {
+  display: flex;
+  height: calc(100vh - 72px); /* header height */
+  overflow: hidden;
+}
+
+
+.content-area {
+  flex: 1;
+  background: #f4f6fb;
+
+  /* ✅ ONLY content scrolls */
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding: 30px;
+}
+/* ===== THEME VARIABLES ===== */
+:root {
+  --bg-main: #f4f6fb;
+  --bg-card: #ffffff;
+  --bg-sidebar: linear-gradient(180deg, #1e3c72, #2a5298);
+  --bg-header: linear-gradient(90deg, #1e3c72, #2a5298);
+
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --border-color: #e5e7eb;
+}
+
+/* ===== DARK MODE ===== */
+[data-theme="dark"] {
+  --bg-main: #0f172a;
+  --bg-card: #020617;
+  --bg-sidebar: linear-gradient(180deg, #020617, #020617);
+  --bg-header: linear-gradient(90deg, #020617, #020617);
+
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --border-color: #1e293b;
+}
+
+/* ===== GLOBAL ===== */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background: var(--bg-main);
+  color: var(--text-primary);
+  overflow: hidden;
+}
+

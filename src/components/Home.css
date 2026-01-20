@@ -1,0 +1,51 @@
+.header {
+  height: 72px;
+  background: linear-gradient(90deg, #1e3c72, #2a5298);
+
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+
+  padding: 0 24px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Left logo */
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.company-logo {
+  height: 40px;
+}
+
+/* Center title */
+.header-title {
+  margin: 0;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 0.5px;
+}
+
+/* Right spacer (intentionally empty) */
+.header-right {
+  width: 40px; /* balances logo width */
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .company-logo {
+    height: 32px;
+  }
+
+  .header-title {
+    font-size: 18px;
+  }
+}

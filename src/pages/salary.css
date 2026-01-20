@@ -1,0 +1,52 @@
+@import "./Employees.css";
+
+/* Salary page specific layout */
+.form-box {
+  align-items: center;
+}
+
+select,
+input[type="month"] {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  min-width: 220px;
+}
+
+select:focus,
+input[type="month"]:focus {
+  outline: none;
+  border-color: #1e3c72;
+}
+
+/* Attendance summary box */
+.summary-box {
+  margin-top: 20px;
+  padding: 18px;
+  background: #f9fafb;
+  border-radius: 14px;
+  border-left: 5px solid #1e3c72;
+}
+
+.summary-box p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* Final salary highlight */
+.salary-box {
+  margin-top: 25px;
+  padding: 16px;
+  background: linear-gradient(135deg, #1e3c72, #4facfe);
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+.summary-box {
+  background: var(--bg-card);
+  color: var(--text-primary);
+}

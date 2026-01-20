@@ -1,0 +1,113 @@
+.header {
+  height: 72px;
+  background: linear-gradient(90deg, #1e3c72, #2a5298);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  padding: 0 24px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Left logo */
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.company-logo {
+  height: 40px;
+  cursor: pointer;
+}
+
+/* Center title */
+.header-title {
+  margin: 0;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 0.5px;
+}
+
+/* Right avatar */
+.header-right {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* Avatar circle */
+.avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Dropdown */
+.profile-menu {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  background: white;
+  width: 160px;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  z-index: 200;
+}
+
+.profile-name {
+  font-weight: 600;
+  padding: 8px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 6px;
+}
+
+.profile-menu button {
+  width: 100%;
+  padding: 8px 10px;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.profile-menu button:hover {
+  background: #f3f4f6;
+}
+
+.logout-btn {
+  color: #ef4444;
+}
+
+/* Mobile tweaks */
+@media (max-width: 768px) {
+  .header-title {
+    font-size: 18px;
+  }
+
+  .company-logo {
+    height: 32px;
+  }
+
+  .avatar {
+    width: 32px;
+    height: 32px;
+  }
+}
+.header {
+  background: var(--bg-header);
+}
